@@ -21,25 +21,30 @@ const Home: React.FC = () => {
     { label: "Python", colorClass: "badge-accent1" },
     { label: "TypeScript", colorClass: "badge-accent2" },
     { label: "Data", colorClass: "badge-accent3" },
-    { label: "html", colorClass: "badge-accent1" },
-    { label: "css", colorClass: "badge-accent2" },
+    { label: "React", colorClass: "badge-accent1" },
+    { label: "Node.js", colorClass: "badge-accent2" },
   ];
 
   const projects: Project[] = [
     {
-      title: "Portfolio",
-      description: "Site personnel développé avec React et TypeScript pour présenter mes projets et mon parcours.",
-      tags: ["React", "TypeScript", "CSS"],
+      title: "CodeWash — Level Up RPG",
+      description: "Reprise d'un jeu éducatif existant : tests de caractérisation, intégration continue, refactorings par petites étapes, décisions d'architecture documentées et version bureau Windows.",
+      tags: ["React", "Vite", "Electron", "CI"],
     },
     {
-      title: "Projet à venir",
-      description: "Description de ton prochain projet. Remplace ce texte par tes vraies réalisations.",
-      tags: ["Python", "Data"],
+      title: "NextBuy",
+      description: "Analyse de millions de commandes de supermarché et modèles de prédiction du comportement client : 92,5 % d'accuracy sur la prédiction du profil d'acheteur.",
+      tags: ["Python", "Pandas", "scikit-learn", "LightGBM"],
     },
     {
-      title: "Projet à venir",
-      description: "Un autre emplacement pour mettre en valeur tes travaux scolaires ou personnels.",
-      tags: ["HTML", "CSS"],
+      title: "Alice-AI",
+      description: "Moteur NLP qui génère des fiches de livres : thèmes (LDA), entités nommées, résumé automatique et recherche de livres similaires.",
+      tags: ["Python", "spaCy", "Gensim", "NLP"],
+    },
+    {
+      title: "E-todo",
+      description: "Application full-stack de gestion de tâches avec authentification JWT, API REST et base MySQL, entièrement conteneurisée.",
+      tags: ["React", "TypeScript", "Node.js", "Docker"],
     },
   ];
 
@@ -77,8 +82,8 @@ const Home: React.FC = () => {
           </h1>
 
           <p className="subtitle">
-            Étudiant en informatique passionné par le <span>code</span> et la{" "}
-            <span>data</span>.
+            Étudiant en 2e année à Epitech Toulouse, passionné par le <span>code</span>, la{" "}
+            <span>data</span> et l'IA. Je recherche un stage de 4 mois (avril à juillet 2027).
           </p>
 
           <div className="cta-group">
@@ -93,7 +98,8 @@ const Home: React.FC = () => {
           <p className="section-tag">— Mes réalisations</p>
           <h2>Projets</h2>
           <p className="section-subtitle">
-            Une sélection de mes travaux récents et de ce sur quoi je travaille en ce moment.
+            Une sélection de mes projets réalisés à Epitech. Le code est disponible sur{" "}
+            <a href="https://github.com/PoulpeHumide">GitHub</a>.
           </p>
 
           <div className="projects-grid">
@@ -125,12 +131,12 @@ const Home: React.FC = () => {
               <p className="company">Epitech</p>
             </div>
             <div className="timeline-item">
-              <span className="timeline-date">2024 — 2025</span>
-              <h3>Baccalauréat</h3>
-              <p className="company">Lycée</p>
+              <span className="timeline-date">2021 — 2024</span>
+              <h3>Baccalauréat général (spécialités Maths et Informatique)</h3>
+              <p className="company">Lycée Las Cases, Lavaur</p>
             </div>
             <div className="timeline-item">
-              <span className="timeline-date">2024</span>
+              <span className="timeline-date">2024 — 2025</span>
               <h3>Préparateur de Commande</h3>
               <p className="company">Céram Décor</p>
             </div>
