@@ -26,4 +26,4 @@ Le site est alors accessible sur http://localhost:5173.
 ## Auteur
 
 Sean Mesman — étudiant en 2e année à Epitech Toulouse (développement web, data et IA).
-GitHub : https://github.com/PoulpeHumide
+GitHub : https://github.com/seanmesman

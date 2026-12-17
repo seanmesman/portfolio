@@ -99,7 +99,7 @@ const Home: React.FC = () => {
           <h2>Projets</h2>
           <p className="section-subtitle">
             Une sélection de mes projets réalisés à Epitech. Le code est disponible sur{" "}
-            <a href="https://github.com/PoulpeHumide">GitHub</a>.
+            <a href="https://github.com/seanmesman">GitHub</a>.
           </p>
 
           <div className="projects-grid">
