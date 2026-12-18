@@ -383,6 +383,43 @@ h2 {
   letter-spacing: 0.04em;
 }
 
+.project-card h3 a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.project-card h3 a:hover {
+  color: var(--accent1);
+}
+
+.project-link {
+  display: inline-block;
+  margin-top: 20px;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--accent2);
+  text-decoration: none;
+}
+
+.project-link:hover {
+  text-decoration: underline;
+}
+
+.contact-direct {
+  margin-top: 16px;
+  font-size: 15px;
+  color: var(--text-muted);
+}
+
+.contact-direct a {
+  color: var(--accent2);
+  text-decoration: none;
+}
+
+.contact-direct a:hover {
+  text-decoration: underline;
+}
+
 /* ─────────────── EXPERIENCES ─────────────── */
 .experiences-section {
   padding: 120px 0;
@@ -616,4 +653,12 @@ h2 {
   .nav-links { gap: 14px; }
   .cta-group { flex-direction: column; }
   .btn { text-align: center; }
+}
+.section-subtitle a {
+  color: var(--accent2);
+  text-decoration: none;
+}
+
+.section-subtitle a:hover {
+  text-decoration: underline;
 }
